@@ -16,9 +16,8 @@ Embargo.module.php   save guard (Pages::saveReady / saveFieldReady / savedField)
 README.md / AGENTS.md / LICENSE (MIT)
 ```
 
-It runs in production on lowcarbrezepte.de, where a copy lives in
-`site/modules/Embargo/` of that site's repo. Keep the shared files identical
-and port changes both ways.
+If a site carries its own copy of this module under `site/modules/Embargo/`,
+keep the shared files identical and port changes both ways.
 
 ## Conventions
 
